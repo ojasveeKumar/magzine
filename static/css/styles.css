@@ -43,3 +43,16 @@
  .cover-sub{font-size:6px;letter-spacing:.13em}
  .cover-bottom{font-size:5px}
 }
+.landing-cover {
+    display: block;
+    overflow: hidden;
+    position: relative;
+}
+
+.landing-cover > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
