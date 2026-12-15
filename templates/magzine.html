@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html data-theme="light" lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sainik School Mandsaur | E-Magazine</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Noto+Serif+Devanagari:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/styles.css') }}" rel="stylesheet"/></head><body class="reader-body">
+<header class="topbar"><a class="brand" href="{{ url_for('start') }}"><img alt="" src="{{ url_for('static', filename='images/school-emblem.png') }}"/><span>SAINIK SCHOOL</span><small>MANDSAUR</small></a>
+<div class="top-actions"><button aria-label="Toggle theme" class="icon-btn" id="theme-toggle">◐</button><button aria-label="Fullscreen" class="icon-btn" id="fullscreen">⛶</button><a class="home-link" href="{{ url_for('start') }}">HOME</a></div></header>
+<main class="reader"><aside class="side-index"><p class="index-label">IN THIS ISSUE</p><nav aria-label="Magazine pages" id="page-index"></nav></aside>
+<section class="stage"><div class="magazine" id="magazine"><article class="page cover-page" data-title="Cover">
+<img alt="Cadet in ceremonial uniform at Sainik School Mandsaur" class="cover-image" fetchpriority="high" src="{{ url_for('static', filename='images/gallery/page 1.png') }}"/>
+<div class="cover-overlay"></div><div class="cover-content">
+<div class="cover-masthead"><div class="cover-school-lockup"><img alt="Sainik School Mandsaur emblem" class="cover-emblem" src="{{ url_for('static', filename='images/school-emblem.png') }}"/><span>SAINIK SCHOOL<br/><strong>MANDSAUR</strong></span></div><span class="cover-edition" style="font-family: 'Times New Roman', Times, serif;font-size: 30;">PARAKRAM<br/>EDITION 2026</span></div>
+<div class="cover-title-block"><p class="eyebrow">A CELEBRATION OF SCHOOL LIFE</p>
+<h1>A tradition of courage,<br/><em>character &amp; excellence.</em></h1><p class="cover-sub">CAMPUS LIFE  •  LEARNING  •  ACHIEVEMENTS</p></div>
+<div class="cover-bottom"><span>MANDSAUR · MADHYA PRADESH</span><span>LEARN · LEAD · SERVE</span></div></div></article>
+<!-- SCHOOL PROFILE PAGE: Aim, Motto, Crest & Colour -->
+<article class="page school-profile-page" data-title="School, Motto &amp; Colour">
+<div class="page-head"><span>OUR IDENTITY</span><span>02 / 09</span></div>
+<div class="school-profile-hero">
+<figure class="photo-card"><img alt="Cadets in ceremonial uniform saluting on the parade ground" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/school_2.jpg') }}"/><figcaption>PARADE &amp; SALUTE</figcaption></figure>
+<div class="school-profile-logos"><img alt="Sainik Schools Society emblem" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/school_3.png') }}"/><img alt="Sainik School Mandsaur crest" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/school_4.png') }}"/></div></div>
+<div class="school-profile-title"><p class="eyebrow">SCHOOL, MOTTO AND COLOUR</p><h2>Aim, motto<br/><em>&amp; colour.</em></h2></div>
+<div class="school-profile-columns">
+<div class="profile-block"><h3>AIM</h3><p>The aim of Sainik School Mandsaur is to nurture cadets through a holistic Sainya Gurukul styled education that blends academic excellence, military discipline, leadership training and the Sanskaras of Vidya Bharati.</p><p>In alignment with CBSE and NEP, we strive to develop future-ready, competent and nationalist citizens—strong in character, confident in conduct, emotionally intelligent, physically resilient and technically capable—ready to lead with integrity and serve the nation with honour.</p></div>
+<div class="profile-block"><h3>MOTTO</h3><p class="motto-quote" lang="hi">“स्वयमेव मृगेन्द्रता”</p><p>A lion does not need a coronation ceremony to become the king of the jungle; he himself becomes the king by his actions and courage.</p>
+<h3 class="colour-h">COLOUR</h3><ul class="colour-list"><li><i style="background:#2457a6"></i><span><b>Blue</b> — liveliness</span></li><li><i style="background:#e2b63a"></i><span><b>Yellow</b> — awakening</span></li><li><i style="background:#b3262b"></i><span><b>Red</b> — sacrifice</span></li></ul></div></div>
+<div class="school-profile-bottom"><figure class="photo-card"><img alt="Cadets carrying flags on motorcycles and a jeep during a ceremonial display" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/school_1.jpg') }}"/><figcaption>CEREMONIAL DISPLAY</figcaption></figure>
+<div class="profile-block"><h3>CREST</h3><ul class="crest-list"><li><span>Book</span> represents <em lang="hi">“ज्ञान”</em></li><li><span>Lamp</span> represents <em lang="hi">“असतो मा सद्गमय”</em></li><li><span>Burning torch</span> represents <em lang="hi">“शौर्य”</em></li><li><span>Crossed swords</span> represent <em lang="hi">“पराक्रम”</em></li></ul></div></div>
+<footer class="page-foot"><span>LEARN · LEAD · SERVE</span><span>02</span></footer></article>
+<!-- END SCHOOL PROFILE PAGE -->
+<!-- MAGAZINE EDITORS PAGE -->
+<article class="page editors-page" data-title="Magazine Editors">
+
+    <div class="page-head">
+        <span>THE EDITORIAL TEAM</span>
+        <span>03 / 09</span>
+    </div>
+
+    <div class="editors-heading">
+        <p class="eyebrow">BEHIND THE EDITION</p>
+        <h2><em>Editors.</em></h2>
+        <p class="lead">
+            The creative minds and dedicated efforts behind
+            this edition of the Sainik School Mandsaur magazine.
+        </p>
+    </div>
+
+    <div class="editors-grid">
+
+        <div class="editor-card">
+            <div class="editor-photo">
+                <img
+                    src="{{ url_for('static', filename='images/editors/SHIVRAJ SINGH.jpg') }}"
+                    alt="Shivraj Singh"
+                    loading="lazy">
+            </div>
+            <h3>Shivraj Singh</h3>
+            <p>MAGAZINE EDITOR<br>CREATIVE MIND BEHIND THE PAGES</p>
+        </div>
+
+        <div class="editor-card">
+            <div class="editor-photo">
+                <img
+                    src="{{ url_for('static', filename='images/editors/OJASVEE KUMAR.png') }}"
+                    alt="Ojasvee Kumar"
+                    loading="lazy">
+            </div>
+            <h3>Ojasvee Kumar</h3>
+            <p>MAGAZINE EDITOR<br>DEVELOPER FOR THE MAGZINE WEBSITE</p>
+        </div>
+
+        <div class="editor-card">
+            <div class="editor-photo">
+                <img
+                    src="{{ url_for('static', filename='images/editors/ANIRUDH PANCHURI.jpg') }}"
+                    alt="Anirudh Pachori"
+                    loading="lazy">
+            </div>
+            <h3>Anirudh Pachori</h3>
+            <p>MAGAZINE EDITOR<br>PHOTO EDITOR</p>
+        </div>
+
+    </div>
+
+    <footer class="page-foot">
+        <span>SAINIK SCHOOL MANDSAUR</span>
+        <span>03</span>
+    </footer>
+
+</article>
+<!-- END MAGAZINE EDITORS PAGE -->
+ 
+ <!--classroom page-->
+<article class="page classroom-page" data-title="Classroom Activities">
+<div class="page-head"><span>LEARNING IN ACTION</span><span>04 / 09</span></div>
+<div class="editorial-copy"><p class="eyebrow">SAINIK SCHOOL MANDSAUR</p><h2>Curiosity in<br/><em>every classroom.</em></h2><p class="lead">From focused classroom learning to hands-on projects, innovation and shared achievements, every activity is a chance to explore, create and grow.</p></div>
+<div class="photo-grid classroom-grid">
+<figure class="photo-card"><img alt="Cadets taking part in a classroom learning activity" loading="lazy" src="{{ url_for('static', filename='images/gallery/1_classroom_enhanced.jpg') }}"/><figcaption>CLASSROOM LEARNING</figcaption></figure>
+<figure class="photo-card"><img alt="Students gathered for an awards and recognition moment" loading="lazy" src="{{ url_for('static', filename='images/gallery/2_awards_group_enhanced.jpg') }}"/><figcaption>ACHIEVEMENTS &amp; RECOGNITION</figcaption></figure>
+<figure class="photo-card"><img alt="Students participating in Pragati Parv activities" loading="lazy" src="{{ url_for('static', filename='images/gallery/3_pragati_parv_enhanced.jpg') }}"/><figcaption>PRAGATI PARV</figcaption></figure>
+<figure class="photo-card"><img alt="Students exploring robotics and technology" loading="lazy" src="{{ url_for('static', filename='images/gallery/4_robotics_lab_enhanced.jpg') }}"/><figcaption>ROBOTICS &amp; INNOVATION</figcaption></figure>
+<figure class="photo-card"><img alt="School corridor and everyday campus life" loading="lazy" src="{{ url_for('static', filename='images/gallery/5_corridor_enhanced.jpg') }}"/><figcaption>EVERYDAY CAMPUS LIFE</figcaption></figure>
+</div><footer class="page-foot"><span>LEARN · LEAD · SERVE</span><span>04</span></footer></article>
+
+
+<!-- GREETINGS PAGE -->
+<article class="page greetings-page" data-title="Greetings &amp; Messages">
+<div class="page-head"><span>MESSAGES &amp; BLESSINGS</span><span>05 / 09</span></div>
+<div class="greetings-heading"><p class="eyebrow">GLIMPSES OF GRANDEUR</p><h2>Words that<br/><em>inspire us.</em></h2></div>
+<div class="greetings-grid">
+<div class="greeting-card"><figure class="greeting-photo"><img alt="Shri Govind Chandra Ji Mahant addressing the gathering" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/greetings_1.jpg') }}"/></figure><div class="greeting-text"><h3>Heartfelt Greetings!</h3><p>Parakram is not merely an achievement but a reflection of courage, determination and dedication. Sainik School Mandsaur beautifully embodies these values through its cadets, activities and traditions. May the spirit of valour and perseverance continue to inspire young minds to serve the nation with honour.</p><strong>Shri Govind Chandra Ji Mahant</strong><small>All India Organisation Secretary, Vidya Bharati<br/>Akhil Bharatiya Shiksha Sansthan, New Delhi</small></div></div>
+<div class="greeting-card"><figure class="greeting-photo"><img alt="Col Manisha Sharma speaking at the Mentor&#8217;s Visit" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/greetings_3.jpg') }}"/></figure><div class="greeting-text"><h3>Warm Greetings!</h3><p>Sainik School Mandsaur&#8217;s dedication to academic excellence, discipline, leadership and patriotism is truly commendable. Its efforts in nurturing confident and responsible cadets will inspire future generations to serve the nation with honour, commitment and pride. I extend my heartfelt wishes for the school&#8217;s continued growth and success.</p><strong>Col Manisha Sharma</strong><small>Principal, Sainik School Rewa, Madhya Pradesh</small></div></div>
+<div class="greeting-card"><figure class="greeting-photo"><img alt="Shri Rajdeep Ji Parwal speaking at the Investiture Ceremony" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/greetings_2.jpg') }}"/></figure><div class="greeting-text"><h3>On Time &amp; Effort</h3><p>Time is one of life&#8217;s greatest treasures. Make every moment meaningful through learning, hard work and positive thinking. Success does not come overnight; it is built through patience, consistency and continuous improvement. Never fear failure, for every experience teaches you something valuable. Use your time wisely, turn challenges into opportunities and let your efforts shape a brighter future.</p><strong>Shri Rajdeep Ji Parwal</strong><small></small></div></div>
+<div class="greeting-card"><figure class="greeting-photo"><img alt="Shri Dashrath Singh Jhala presenting a memento to a cadet" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/greetings_4.jpg') }}"/></figure><div class="greeting-text"><h3>Respected Organisers</h3><p>Always march forward with discipline, courage and determination. Remember, your uniform represents not just your school, but the values of honour, integrity and patriotism. Dream big, work hard and strive to make Sainik School Mandsaur proud. Let your dedication today become the strength of our nation&#8217;s tomorrow.</p><strong>Shri Dashrath Singh Jhala</strong><small></small></div></div>
+</div>
+<footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>05</span></footer></article>
+<!-- END GREETINGS PAGE -->
+<!-- SPORTING CHRONICLES PAGE -->
+<article class="page story-page sports-page" data-title="The Sporting Chronicles">
+<div class="page-head"><span>THE SPORTING CHRONICLES</span><span>06 / 09</span></div>
+<div class="sec-heading"><p class="eyebrow">THE SPORTING CHRONICLES</p><h2>Driven by passion,<br/><em>united by sport.</em></h2></div>
+<div class="story-stack">
+<section class="story"><figure class="story-photo"><img alt="Cadets with their gold medals after the 4x100 metre relay" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/sports_relay.jpg') }}"/><figcaption>GOLD IN 4×100 M RELAY</figcaption></figure>
+<div class="story-body"><p class="eyebrow">CBSE CLUSTER · BHOPAL ATHLETICS MEET</p><h3>A Golden Run to Glory!</h3>
+<p>Speed, determination and teamwork took center stage at the CBSE Cluster Bhopal Athletics Meet, where our cadets delivered an outstanding performance. <b>Meetu Singh, Prashant Kumar, Vineet Kumar, Anand Yadav</b> and <b>Vikas Gurjar</b> secured the gold medal in the 4×100-metre relay, showcasing remarkable coordination, teamwork and speed.</p>
+<p>Adding another golden feather to the school&#8217;s cap, <b>Durgesh Singh Tomar</b> clinched gold in the 800-metre race, displaying exceptional stamina, endurance and determination. These achievements reflect the spirit of Sainik School Mandsaur — where discipline shapes champions and perseverance leads to glory. <b>Our champions have made us proud!</b></p></div></section>
+<section class="story flip"><figure class="story-photo"><img alt="The Sainik School Mandsaur hockey team with their trophy" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/sports_hockey.jpg') }}"/><figcaption>HOCKEY MASTERS</figcaption></figure>
+<div class="story-body"><p class="eyebrow">CBSE CLUSTER TOURNAMENT</p><h3>Hockey Champions – A Victory to Remember!</h3>
+<p>Displaying exceptional teamwork, skill and determination, the Sainik School Mandsaur Hockey Team emerged victorious at the CBSE Cluster Tournament under the inspiring captaincy of <b>Captain Aakash Kumar</b>. Their remarkable performance, strategic play and unwavering team spirit brought glory to the school, making every cadet proud!</p></div></section>
+</div>
+<footer class="page-foot"><span>LEARN · LEAD · SERVE</span><span>06</span></footer></article>
+<!-- END SPORTING CHRONICLES PAGE -->
+<!-- BEYOND THE CLASSROOM PAGE -->
+<article class="page story-page beyond-page" data-title="Beyond the Classroom">
+<div class="page-head"><span>BEYOND THE CLASSROOM</span><span>07 / 09</span></div>
+<div class="sec-heading"><p class="eyebrow">MEMORIES OUTSIDE THE CLASSROOM</p><h2>Beyond the<br/><em>classroom.</em></h2></div>
+<div class="beyond-grid">
+<section class="story wide"><figure class="story-photo"><img alt="Cadets gathered at the Pashupatinath Temple in Mandsaur" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/excursion_pashupatinath.jpg') }}"/><figcaption>A SPIRITUAL EXCURSION TO PASHUPATINATH TEMPLE</figcaption></figure>
+<div class="story-body"><p class="eyebrow">TEMPLE VISIT</p><h3>Pashupatinath Temple</h3><p>The cadets visited the sacred Pashupatinath Temple in Mandsaur, experiencing its spiritual charm and cultural heritage. The visit was a beautiful blend of devotion, exploration and togetherness.</p></div></section>
+<section class="story stack"><figure class="story-photo"><img alt="Collage of cadets enjoying a movie outing" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/excursion_cinematic.jpg') }}"/><figcaption>“A CINEMATIC EXPERIENCE”</figcaption></figure>
+<div class="story-body"><p>A delightful movie outing gave the cadets a refreshing break from their daily routine. Filled with entertainment, laughter and companionship, it turned into a memorable day beyond the classroom.</p></div></section>
+<section class="story stack"><figure class="story-photo"><img alt="Senior cadets at Banjari Balaji Mandir" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/excursion_banjari.jpg') }}"/><figcaption>SEEKING BLESSINGS, CREATING MEMORIES!</figcaption></figure>
+<div class="story-body"><p>The senior cadets embarked on a spiritual excursion to Banjari Balaji Mandir, seeking blessings and moments of peace. The visit offered an opportunity to reconnect with tradition while strengthening the bonds of friendship.</p></div></section>
+</div>
+<footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>07</span></footer></article>
+<!-- END BEYOND THE CLASSROOM PAGE -->
+<!-- VARDI CEREMONY PAGE -->
+<article class="page story-page vardi-page" data-title="Vardi Ceremony">
+<div class="page-head"><span>A PROUD MILESTONE</span><span>08 / 09</span></div>
+<div class="sec-heading"><p class="eyebrow">THE UNIFORM</p><h2>Vardi<br/><em>Ceremony.</em></h2></div>
+<figure class="story-photo vardi-photo"><img alt="A cadet being honoured with the vardi at the ceremony" loading="lazy" src="{{ url_for('static', filename='images/pptx_pages/vardi_salute.jpg') }}"/><figcaption>VARDI CEREMONY</figcaption></figure>
+<blockquote class="vardi-quote">“The Pride of the Uniform, The Honour of the Nation.”</blockquote>
+<p class="vardi-text">The Vardi Ceremony is a proud milestone in every cadet&#8217;s life, marking the beginning of a journey filled with discipline, dedication and responsibility. The uniform symbolises honour, unity and the spirit of serving the nation.</p>
+<footer class="page-foot"><span>LEARN · LEAD · SERVE</span><span>08</span></footer></article>
+<!-- END VARDI CEREMONY PAGE -->
+<article class="page back-page" data-title="Back cover">
+<img alt="School community group photograph" class="back-photo" loading="lazy" src="{{ url_for('static', filename='images/gallery/back cover.jpg') }}"/><div class="back-shade"></div>
+<div class="back-content"><img alt="School emblem" class="back-emblem" loading="lazy" src="{{ url_for('static', filename='images/school-emblem.png') }}"/><p class="eyebrow">SAINIK SCHOOL MANDSAUR</p>
+<h2>The journey<br/><em>continues.</em></h2><p>LEARN WITH PURPOSE • LEAD WITH INTEGRITY • SERVE WITH PRIDE</p><span>MANDSAUR · MADHYA PRADESH</span></div></article></div>
+<!--end of classroom page-->
+<div class="reader-controls"><button class="control-btn" id="prevPage" type="button">PREVIOUS</button>
+<div class="progress-wrap"><span id="page-count">01 / 09</span><div class="progress"><span id="progress-bar"></span></div></div>
+<button class="control-btn" id="nextPage" type="button">NEXT</button></div>
+<p class="keyboard-hint">Use ← / → or W / S to turn pages</p></section></main>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script></body></html>
