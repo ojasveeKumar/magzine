@@ -343,3 +343,35 @@ body.modal-open{overflow:hidden}
  .page[data-fx="tilt"] :is(.photo-card,.single-photo,.contents-photo){transform:none}
 }
 @media(max-width:620px){.reader-body .brand span,.reader-body .brand small{display:none}}
+/* ===== EDITORIAL ON THE EDITORS PAGE ===== */
+.editors-page .editors-heading{margin-top:1%;margin-bottom:2.2cqw}
+.editors-page .editors-heading h2{font-size:clamp(34px,4.6vw,54px);margin:8px 0}
+
+.editorial-block{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:2.2cqw 0 2cqw;margin-bottom:2.4cqw;
+}
+.editorial-title{
+  font:600 1.9cqw/1.2 'Playfair Display',serif;color:var(--accent);
+  letter-spacing:.04em;margin:0 0 1.4cqw;
+}
+.editorial-text{column-count:2;column-gap:3.2cqw;column-rule:1px solid var(--line)}
+.editorial-text p{
+  font-size:1.18cqw;line-height:1.7;color:var(--ink);
+  margin:0 0 1.1cqw;text-align:justify;hyphens:auto;break-inside:avoid-column;
+}
+.editorial-text p:first-child::first-letter{
+  float:left;font:600 4.6cqw/.85 'Playfair Display',serif;
+  color:var(--accent);padding:.35cqw .8cqw 0 0;
+}
+.editorial-text .editorial-sign{
+  margin:1.4cqw 0 0;font-weight:700;letter-spacing:.12em;font-size:.95cqw;color:var(--accent);
+}
+.editorial-text .editorial-sign span{
+  display:block;margin-top:.4cqw;font-weight:500;letter-spacing:.04em;color:var(--muted);font-size:1cqw;
+}
+
+/* make room: smaller editor photos */
+.editors-page .editors-grid{gap:2.4cqw;align-items:start;flex:0 1 auto}
+.editors-page .editor-photo{width:80%;margin:0 auto}
+.editors-page .editor-card h3{margin:1.4cqw 0 .5cqw}
