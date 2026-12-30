@@ -396,5 +396,163 @@ body.modal-open{overflow:hidden}
 .editors-page .editor-card h3{font-size:1.9cqw;margin:1cqw 0 .4cqw}
 .editors-page .editor-card p{font-size:1cqw;letter-spacing:.15em;margin:0}
 
+/* ==========================================
+   EDITORS PAGE — REFINED PHOTO LAYOUT
+========================================== */
+
+.editors-page {
+    overflow: hidden;
+}
+
+.editors-page .editors-heading {
+    margin: 1.5cqw 0 1.8cqw;
+}
+
+.editors-page .editors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 2cqw 3cqw;
+    flex: 1;
+    min-height: 0;
+    align-items: start;
+    margin-bottom: 1cqw;
+}
+
+.editors-page .editor-card {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.editors-page .editor-photo {
+    width: 75%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    margin: 0 auto;
+    border: 1px solid var(--line);
+    background: #deded6;
+}
+
+.editors-page .editor-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.editors-page .editor-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8cqw;
+    line-height: 1.2;
+    margin: 1cqw 0 .5cqw;
+    color: var(--ink);
+}
+
+.editors-page .editor-card p {
+    font-size: .95cqw;
+    line-height: 1.5;
+    letter-spacing: .1em;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0;
+}
+
+@media(max-width:620px) {
+    .editors-page .editors-grid {
+        gap: 2cqw;
+    }
+
+    .editors-page .editor-photo {
+        width: 85%;
+    }
+
+    .editors-page .editor-card h3 {
+        font-size: 2.4cqw;
+    }
+
+    .editors-page .editor-card p {
+        font-size: 1.5cqw;
+    }
+}
+
+
+/* ==========================================
+   INSTRUCTORS — 10 PHOTO LAYOUT
+========================================== */
+
+.instructors-page .instructors-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 2cqw 1.3cqw;
+    flex: 1;
+    min-height: 0;
+    margin-bottom: 1.5cqw;
+}
+
+.instructors-page .instructor {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #cfd3d8;
+}
+
+.instructors-page .instructor img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.instructors-page .instructor figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 4cqw 1cqw 1.2cqw;
+    background: linear-gradient(
+        transparent,
+        rgba(6,12,24,.95)
+    );
+    border-bottom: .35cqw solid var(--accent);
+    color: #fff;
+}
+
+.instructors-page .instructor figcaption strong {
+    display: block;
+    font: 600 1.35cqw/1.2 'Playfair Display', serif;
+    overflow-wrap: anywhere;
+}
+
+.instructors-page .instructor figcaption span {
+    display: block;
+    margin-top: .5cqw;
+    font-size: .85cqw;
+    line-height: 1.3;
+    letter-spacing: .08em;
+    font-weight: 700;
+    color: #f1d39c;
+}
+
+/* Print and mobile compatibility */
+@media print {
+    .instructors-page .instructors-grid {
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+}
+
 /* Flip view: size page margins from the page, not the window */
 .flip-sheet>.page.school-profile-page,.flip-sheet>.page.greetings-page,.flip-sheet>.page.story-page{padding:5.2% 6%;gap:1.6%}
