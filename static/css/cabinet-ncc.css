@@ -5,6 +5,8 @@
 }
 .photo-mosaic{flex:1;min-height:0;display:grid;gap:1.4cqw}
 
+
+
 .cabinet-mosaic{
   grid-template-columns:repeat(6,minmax(0,1fr));
   grid-template-rows:1.55fr 1fr 1fr;
