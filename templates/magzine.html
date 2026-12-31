@@ -129,7 +129,55 @@
 
 </article>
 <!-- END MAGAZINE EDITORS PAGE -->
- 
+ <!-- MENTORS PAGE -->
+<article class="page story-page mentors-page" data-title="Our Mentors">
+<div class="page-head"><span>OUR FACULTY</span><span>04 / 15</span></div>
+<div class="sec-heading"><p class="eyebrow">THE MENTORS BEHIND OUR SUCCESS</p><h2>Our<br/><em>mentors.</em></h2></div>
+
+<div class="mentor-heads">
+{% for name, role, file in [
+  ('AK Chaturvedy','Principal & Commandant','principal'),
+  ('Mrs. Seema Gupta','Academic Head','seema'),
+  ('Mr. Arun Paliwal','Exam Department Head','arun')] %}
+  <figure>
+    <img src="{{ url_for('static', filename='images/mentors/' ~ file ~ '.jpg') }}" alt="{{ name }}" loading="lazy">
+    <figcaption><strong>{{ name }}</strong><span>{{ role }}</span></figcaption>
+  </figure>
+{% endfor %}
+</div>
+
+<ul class="mentor-list">
+{% for name, degree in [
+  ('Mr. Manish Malviya','M.Com, PGDCA, D.El.Ed'),
+  ('Mrs. Rashmi Jain','M.Com, M.A, B.Ed'),
+  ('Mr. Sachin Chauhan','M.Com, CCNA, D.El.Ed'),
+  ('Ms. Vaishnavi Solanki','B.Com, PGDCA'),
+  ('Mrs. Manju Tomar','M.A English, D.El.Ed'),
+  ('Mrs. Teena Tiwari','M.A Hindi & Sanskrit, B.Ed, PGDCA'),
+  ('Mr. Arun Paliwal','BCA, M.Sc CS, D.El.Ed, B.Ed'),
+  ('Mrs. Seema Gupta','M.Sc, B.Ed, Basic Computer Course'),
+  ('Mr. Surendra Singh Chauhan','M.Sc Maths, M.A Hindi Lit., B.Ed'),
+  ('Mr. Nirvikar Baggad','B.Sc Statistics, M.Sc CS'),
+  ('Mrs. Neeta Sharma','M.A Hindi, B.Ed, PGDCA'),
+  ('Mrs. Shraddha Jain','M.Com, PGDCA, Dip. Calligraphy'),
+  ('Mrs. Vibhuti Mishra','MBA Finance, M.A English, B.Ed'),
+  ('Mrs. Anjali Dhakad','M.Sc Maths, B.Ed'),
+  ('Ms. Stuti Raphael',''),
+  ('Mrs. Swati Solanki','M.A Sociology & Pol. Science, M.Sc Botany'),
+  ('Mrs. Priyanka Shrotriya','M.A Dance'),
+  ('Mrs. Monika Kocheta','M.A, PGDCA, B.Ed'),
+  ('Mrs. Princy Acharya','M.Sc Maths'),
+  ('Mr. Nitesh Sharma','MCA'),
+  ('Mr. Satish Hada','B.P.A, Graduate'),
+  ('Mrs. Harsha Sen','BE, MBA, B.Ed'),
+  ('Mrs. Swati Gandhi Maru','M.A Psychology'),
+  ('Mrs. Megha Gupta','B.A, M.A, B.Ed')] %}
+  <li><b>{{ name }}</b><span>{{ degree }}</span></li>
+{% endfor %}
+</ul>
+<footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>04</span></footer>
+</article>
+<!-- END MENTORS PAGE -->
  <!--classroom page-->
 <article class="page classroom-page" data-title="Classroom Activities">
 <div class="page-head"><span>LEARNING IN ACTION</span><span>04 / 14</span></div>
