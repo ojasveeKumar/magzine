@@ -580,3 +580,24 @@ body.modal-open{overflow:hidden}
 .culture-row blockquote{margin:0;font:italic 500 13px/1.45 'Playfair Display',serif}
 .culture-row:nth-child(even){grid-template-columns:2fr 3fr}
 .culture-row:nth-child(even) img{order:2}
+
+/* Mentors page: teacher details scale with the page width (desktop and mobile) */
+.mentors-page .sec-heading h2{font-size:5.4cqw;line-height:1.02;margin:1cqw 0 0}
+.mentors-page .sec-heading .eyebrow{font-size:1.3cqw;margin:0}
+.mentors-page .mentor-heads{gap:1.6cqw}
+.mentors-page .mentor-heads img{width:56%}
+.mentors-page .mentor-heads strong{font-size:1.9cqw}
+.mentors-page .mentor-heads span{font-size:1.45cqw}
+.mentors-page .mentor-list{margin:1cqw 0;padding-top:.6cqw;column-gap:2.4cqw}
+.mentors-page .mentor-list li{min-height:0;font-size:1.7cqw;line-height:1.2}
+.mentors-page .mentor-list b{font-size:2.1cqw}
+/* Small pages (phones): larger relative text so it stays readable */
+@container (max-width:480px){
+  .mentors-page .sec-heading h2{font-size:6cqw}
+  .mentors-page .sec-heading .eyebrow{font-size:2cqw}
+  .mentors-page .mentor-heads img{width:44%}
+  .mentors-page .mentor-heads strong{font-size:2.8cqw}
+  .mentors-page .mentor-heads span{font-size:2.2cqw}
+  .mentors-page .mentor-list li{font-size:2.25cqw;line-height:1.15}
+  .mentors-page .mentor-list b{font-size:2.6cqw}
+}
