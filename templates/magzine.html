@@ -178,6 +178,32 @@
 <footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>04</span></footer>
 </article>
 <!-- END MENTORS PAGE -->
+<article class="page story-page architects-page" data-title="The Architects of Excellence">
+<div class="page-head"><span>OUR FACULTY</span><span>05 / 17</span></div>
+<div class="sec-heading"><p class="eyebrow">GUIDING LIGHTS</p><h2>The architects<br/><em>of excellence.</em></h2></div>
+<p class="page-copy">Our teachers are the guiding lights who inspire, nurture and empower every cadet to achieve excellence. With their dedication, wisdom and unwavering support, they instil discipline, knowledge and strong moral values, shaping young minds into responsible citizens and future leaders of the nation.</p>
+<div class="new-photos">
+  <figure class="photo-card"><img src="{{ url_for('static', filename='images/newpages/teachers-1.jpg') }}" alt="Staff at the Republic Day celebration" loading="lazy"><figcaption>REPUBLIC DAY CELEBRATION</figcaption></figure>
+  <figure class="photo-card"><img src="{{ url_for('static', filename='images/newpages/teachers-2.jpg') }}" alt="Staff group photograph in the auditorium" loading="lazy"><figcaption>OUR SCHOOL FAMILY</figcaption></figure>
+</div>
+<footer class="page-foot"><span>LEARN · LEAD · SERVE</span><span>05</span></footer>
+</article>
+ <article class="page story-page culture-page" data-title="The Cultural Kaleidoscope">
+<div class="page-head"><span>CULTURAL LIFE</span><span>13 / 17</span></div>
+<div class="sec-heading"><p class="eyebrow">NOT JUST DISCIPLINE AND DRILL, BUT MUSIC, DANCE AND THRILL!</p><h2>The cultural<br/><em>kaleidoscope.</em></h2></div>
+<div class="new-photos">
+{% for file, quote in [
+  ('culture-1', "They don't just swing their arms in line, they sing with rhythm and shine!"),
+  ('culture-2', "From traditional beats to graceful moves, every dance our heritage proves!"),
+  ('culture-3', "Strength in their stride, fire in their feet – our boys rule the stage with every beat!")] %}
+  <div class="culture-row">
+    <img src="{{ url_for('static', filename='images/newpages/' ~ file ~ '.jpg') }}" alt="Cadets performing on stage" loading="lazy">
+    <blockquote>“{{ quote }}”</blockquote>
+  </div>
+{% endfor %}
+</div>
+<footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>13</span></footer>
+</article>
  <!--classroom page-->
 <article class="page classroom-page" data-title="Classroom Activities">
 <div class="page-head"><span>LEARNING IN ACTION</span><span>04 / 14</span></div>
@@ -287,7 +313,7 @@
 <img alt="School community group photograph" class="back-photo" loading="lazy" src="{{ url_for('static', filename='images/gallery/back cover.jpg') }}"/><div class="back-shade"></div>
 <div class="back-content"><img alt="School emblem" class="back-emblem" loading="lazy" src="{{ url_for('static', filename='images/school-emblem.png') }}"/><p class="eyebrow">SAINIK SCHOOL MANDSAUR</p>
 <h2>The journey<br/><em>continues.</em></h2><p>LEARN WITH PURPOSE • LEAD WITH INTEGRITY • SERVE WITH PRIDE</p><span>MANDSAUR · MADHYA PRADESH</span></div></article></div>
-<!--end of classroom page-->
+
 <div class="flip-stage" id="flipStage" hidden><div class="flip-wrap" id="flipWrap"><div id="flipbook"></div></div></div>
 <div class="reader-controls"><button class="control-btn" id="prevPage" type="button">PREVIOUS</button><button class="control-btn auto-btn" id="autoBtn" type="button" title="Automatic page turning">▶ AUTO</button>
 <div class="progress-wrap"><span id="page-count">01 / 09</span><div class="progress"><span id="progress-bar"></span></div></div>
