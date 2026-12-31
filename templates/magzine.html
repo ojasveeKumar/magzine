@@ -220,19 +220,20 @@
 <article class="page story-page instructors-page" data-title="Our Instructors">
 <div class="page-head"><span>OUR INSTRUCTORS</span><span>13 / 14</span></div>
 <div class="sec-heading"><p class="eyebrow">GUIDING EVERY CADET</p><h2>Our<br/><em>instructors.</em></h2></div>
-<div class="instructors-grid"><figure class="instructor">
-    <img
-        alt="Sanjay Kumar Sharma"
-        loading="lazy"
-        style="object-position:center 12%"
-        src="{{ url_for('static', filename='images/instructors/Sanjay.jpg') }}"
-    />
-    <figcaption>
-        <strong>Sanjay Kumar Sharma</strong>
-        <span>INSTRUCTOR</span>
-    </figcaption>
-</figure><figure class="instructor"><img alt="Y. S. Chandrawat" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Yashwardhan.jpg') }}"/><figcaption><strong>Y. S. Chandrawat</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Ajeet Singh Rajak" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Ajeet_Singh_Rajak.jpg') }}"/><figcaption><strong>Ajeet Singh Rajak</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Antim Kumar Bhatia" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Antim_Kumar.jpg') }}"/><figcaption><strong>Antim Kumar Bhatia</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Ishwar Lal Banjara" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Ishwar_Lal.jpg') }}"/><figcaption><strong>Ishwar Lal Banjara</strong><span>ASST. INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Jitendra Mali" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Jitendra_Mali.jpg') }}"/><figcaption><strong>Jitendra Mali</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Kamlesh Bhati" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Kamlesh_Bhati.jpg') }}"/><figcaption><strong>Kamlesh Bhati</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Komal Prasad Mali" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Komal_Prashad_Mali.jpg') }}"/><figcaption><strong>Komal Prasad Mali</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Lal Singh Chandrawat" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Lal_Singh_Chandrawat.jpg') }}"/><figcaption><strong>Lal Singh Chandrawat</strong><span>INSTRUCTOR</span></figcaption></figure><figure class="instructor"><img alt="Ram Narayan Gurjar" loading="lazy" style="object-position:center 12%" src="{{ url_for('static', filename='images/instructors/Ram_Narayan_Gurjar.jpg') }}"/><figcaption><strong>Ram Narayan Gurjar</strong><span>INSTRUCTOR</span></figcaption></figure></div>
-<footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>13</span></footer>
+<div class="roll"><div class="roll-grid">
+{% for name, file in [
+  ('Sanjay Kumar Sharma','Sanjay'), ('Y. S. Chandrawat','Yashwardhan'),
+  ('Ajeet Singh Rajak','Ajeet_Singh_Rajak'), ('Antim Kumar Bhatia','Antim_Kumar'),
+  ('Ishwar Lal Banjara','Ishwar_Lal'), ('Jitendra Mali','Jitendra_Mali'),
+  ('Kamlesh Bhati','Kamlesh_Bhati'), ('Komal Prasad Mali','Komal_Prashad_Mali'),
+  ('Lal Singh Chandrawat','Lal_Singh_Chandrawat'), ('Ram Narayan Gurjar','Ram_Narayan_Gurjar')
+] %}
+  <figure class="officer">
+    <img src="{{ url_for('static', filename='images/instructors/' ~ file ~ '.jpg') }}" alt="{{ name }}" loading="lazy">
+    <figcaption><strong>{{ name }}</strong><span>{{ 'Asst. Instructor' if file == 'Ishwar_Lal' else 'Instructor' }}</span></figcaption>
+  </figure>
+{% endfor %}
+</div></div><footer class="page-foot"><span>SAINIK SCHOOL MANDSAUR</span><span>13</span></footer>
 </article>
 <article class="page back-page" data-title="Back cover">
 <img alt="School community group photograph" class="back-photo" loading="lazy" src="{{ url_for('static', filename='images/gallery/back cover.jpg') }}"/><div class="back-shade"></div>
